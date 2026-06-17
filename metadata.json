@@ -1,0 +1,6 @@
+{
+  "name": "Yo-Chat",
+  "description": "A modern, responsive social media platform featuring profiles, posts, comments, likes, and follows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
